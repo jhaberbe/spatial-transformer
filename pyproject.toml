@@ -1,0 +1,25 @@
+[project]
+name = "spatial-transformer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "altair>=5.5.0",
+    "igraph>=0.11.9",
+    "ipykernel>=7.0.1",
+    "ipython>=9.6.0",
+    "ipywidgets>=8.1.7",
+    "leidenalg>=0.10.2",
+    "matplotlib>=3.10.7",
+    "nflows>=0.14",
+    "numpy>=2.3.3",
+    "pandas>=2.3.3",
+    "pyro-ppl>=1.9.1",
+    "scanpy>=1.11.4",
+    "scipy>=1.16.2",
+    "seaborn>=0.13.2",
+    "tensorboard>=2.20.0",
+    "torch>=2.9.0",
+    "tqdm>=4.67.1",
+]
